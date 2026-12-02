@@ -22,7 +22,7 @@ export default function Footer() {
 
         <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
           <a
-            href="/Souha_Al_Tahhan_CV.pdf"
+            href="Souha_Al_Tahhan_CV.pdf"
             download
             className="inline-flex items-center space-x-1.5 text-xs text-gray-500 hover:text-brand-600 transition-colors"
           >

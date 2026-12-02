@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     siteName: "Souha Al Tahhan Portfolio",
     images: [
       {
-        url: "/assets/real/careerx_admin_dashboard.png",
+        url: "assets/real/careerx_admin_dashboard.png",
         width: 1200,
         height: 630,
         alt: "Souha Al Tahhan Portfolio"
@@ -43,7 +43,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="favicon.ico" sizes="any" />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark');}}catch(e){}})();`,

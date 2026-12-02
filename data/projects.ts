@@ -36,7 +36,7 @@ export const projectsData: Project[] = [
       "Cloud school management system featuring isolated tenant scopes, 10 decoupled domain modules, dynamic Excel reporting, and interactive OpenAPI documentation.",
     fullDesc:
       "An educational management platform engineered with Laravel using a Modular Monolith architecture. Designed to serve multiple independent schools on a single shared codebase with strict tenant isolation, automated backups, and granular role-based permissions.",
-    image: "/assets/real/school_alrowad_academic_real.png",
+    image: "assets/real/school_alrowad_academic_real.png",
     featured: true,
     role: "Lead Backend Architect & API Designer",
     architecture: [
@@ -75,7 +75,7 @@ export const projectsData: Project[] = [
       "Recruitment and talent matchmaking platform delivering a Single-Page Application experience with Two-Factor Authentication and full Arabic/English localization.",
     fullDesc:
       "CareerX streamlines recruitment workflows into a reactive web application using Inertia.js and React on top of Laravel. Built with Two-Factor Authentication, multi-language support, and clear role hierarchies for admins, recruiters, and candidates.",
-    image: "/assets/real/careerx_admin_dashboard_real.png",
+    image: "assets/real/careerx_admin_dashboard_real.png",
     featured: true,
     role: "Full-Stack Developer",
     architecture: [
@@ -114,7 +114,7 @@ export const projectsData: Project[] = [
       "Task orchestration system featuring decoupled Service Layer patterns, Model Observers, and real-time Firebase Cloud Messaging (FCM) push notifications.",
     fullDesc:
       "Engineered during the ISS Software Solutions backend developer internship. Built to manage team workflows, task assignments, and automated notifications while keeping controllers clean and decoupled from business logic.",
-    image: "/assets/real/task_mgmt_tasks_live.png",
+    image: "assets/real/task_mgmt_tasks_live.png",
     featured: true,
     role: "Backend Engineer",
     architecture: [
@@ -152,7 +152,7 @@ export const projectsData: Project[] = [
       "Desktop Retrieval-Augmented Generation (RAG) assistant for legal and human rights documentation, featuring FAISS vector search, Groq LLM inference, and a Qt GUI.",
     fullDesc:
       "Bachelor graduation project at Al-Shahbaa University, awarded Excellence Honors. Ingests legal treaties on child labor and human rights, chunking and indexing documents to provide verifiable answers with exact source citations.",
-    image: "/assets/real/rag_bot_real_app.png",
+    image: "assets/real/rag_bot_real_app.png",
     featured: true,
     role: "AI & Python Developer",
     architecture: [
@@ -190,7 +190,7 @@ export const projectsData: Project[] = [
       "Multi-merchant digital storefront backend handling vendor stores, product catalogs, automated translation, and cart/order lifecycles.",
     fullDesc:
       "A commerce backend built with Laravel using Action and Service classes. Supports multiple independent vendor stores, two-factor authentication, dynamic catalog management, and automated product translation.",
-    image: "/assets/real/alphastore_admin_real.png",
+    image: "assets/real/alphastore_admin_real.png",
     featured: false,
     role: "Backend Developer",
     architecture: [
@@ -227,7 +227,7 @@ export const projectsData: Project[] = [
     shortDesc: "Modern e-commerce storefront built with Next.js, TypeScript, Tailwind CSS, and state management.",
     fullDesc:
       "A modern, full-featured e-commerce web application built with Next.js and TypeScript. Features responsive product showcases, category navigation, shopping cart state management, and sleek UI components.",
-    image: "/assets/real/pentella_home_real.png",
+    image: "assets/real/pentella_home_real.png",
     featured: true,
     role: "Full-Stack / Frontend Developer",
     architecture: ["Next.js App Router", "Component-Driven UI", "Client State Store"],
@@ -254,7 +254,7 @@ export const projectsData: Project[] = [
     shortDesc: "Clean, responsive online bookstore landing page and curated catalog showcase.",
     fullDesc:
       "A clean, responsive online bookstore landing page and catalog showcase featuring curated book collections, about section, and contact interface.",
-    image: "/assets/real/soho_books_real.png",
+    image: "assets/real/soho_books_real.png",
     featured: false,
     role: "Frontend Developer",
     architecture: ["Semantic HTML5", "Modular CSS3 Styling"],
@@ -281,7 +281,7 @@ export const projectsData: Project[] = [
     shortDesc: "Modern furniture e-commerce storefront with category browsing and user login UI.",
     fullDesc:
       "A modern furniture e-commerce storefront featuring promotional top bar, product category browsing, featured items grid, and dedicated user login interface.",
-    image: "/assets/real/comforty_store_real.png",
+    image: "assets/real/comforty_store_real.png",
     featured: false,
     role: "Frontend Developer",
     architecture: ["Multi-page Static Storefront", "Component-based CSS"],

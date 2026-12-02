@@ -70,7 +70,7 @@ export default function Hero() {
               </a>
               <div className="flex items-center justify-center gap-3 w-full sm:w-auto">
                 <a
-                  href="/Souha_Al_Tahhan_CV.pdf"
+                  href="Souha_Al_Tahhan_CV.pdf"
                   download
                   className="flex-1 sm:flex-initial inline-flex items-center justify-center space-x-2 px-4 py-3 rounded-xl text-sm font-medium text-brand-700 dark:text-brand-300 bg-brand-50 dark:bg-brand-950/60 border border-brand-200 dark:border-brand-800 hover:bg-brand-100 dark:hover:bg-brand-900/60 transition-all duration-200"
                 >
@@ -98,7 +98,7 @@ export default function Hero() {
                 <div className="flex items-center space-x-4">
                   <div className="relative">
                     <img
-                      src="/assets/avatar.jpg"
+                      src="assets/avatar.jpg"
                       alt="Souha Al Tahhan"
                       className="w-16 h-16 rounded-2xl object-cover ring-2 ring-brand-300 dark:ring-brand-700 shadow-md"
                     />
