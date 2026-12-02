@@ -1,0 +1,60 @@
+=== PAGE 1 ===
+SOUHA ALI ALTAHHAN
+SUMMARY
+ﻣﻬﻨﺪﺳﺔ ﺑﺮﻣﺠﻴﺎت ﺧﺮﻳﺠﺔ أﻧﻈﻤﺔ ﻣﻮزﻋﺔ ﺑﻤﺮﺗﺒﺔ اﻟﺸﺮف، ﻣﺘﺨﺼﺼﺔ ﻓﻲ ﺗﻄﻮﻳﺮ ﺗﻄﺒﻴﻘﺎت اﻟﻮﻳﺐ واﻷﻧﻈﻤﺔ اﻟﺨﻠﻔﻴﺔ
+. أﻣﺘﻠﻚ ﺧﺒﺮة ﻋﻤﻠﻴﺔ ﻓﻲ اﻟﺸﺮﻛﺎت اﻟﺒﺮﻣﺠﻴﺔ ﻟﺒﻨﺎء وﺗﻄﻮﻳﺮ ﺣﻠﻮل ﻣﻮﺛﻮﻗﺔ وﻗﺎﺑﻠﺔ ﻟﻠﺘﻮﺳﻊ،Laravel ﺑﺎﻻﻋﺘﻤﺎد ﻋﻠﻰ ﺑﻴﺌﺔ
+وأﺟﻤﻊ ﺑﻴﻦ اﻟﺘﻔﻜﻴﺮ اﻟﺘﺤﻠﻴﻠﻲ ﻓﻲ ﺣﻞ اﻟﻤﺸﻜﻼت، واﻟﺸﻐﻒ ﺑﺎﻟﺘﻌﻠﻢ اﻟﻤﺴﺘﻤﺮ، واﻟﻘﺪرة اﻟﻌﺎﻟﻴﺔ ﻋﻠﻰ اﻟﺘﻮاﺻﻞ واﻟﺘﻌﺎون
+اﻟﻔﻌﺎل ﺿﻤﻦ ﻓﺮق اﻟﻌﻤﻞ.
+souhaaltahhan@gmail.com, +963968788269 ,ﺳﻮرﻳﺎ  ﺣﻠﺐ،  _ اﻟﺰﻫﺮاء
+linkedin
+EDUCATION
+Al-Shahbaa University | Aleppo, Syria
+Bachelor of Science in Information Engineering – Distributed
+Systems
+March 2021 – February 2026
+GPA: 3.46 / 4.00 (Graduated with Excellence Honors)S o f t w a r e  E n g i n e e r  |  B a c k e n d  D e v e l o p e r  ( L a r a v e l )
+WORK EXPERIENCE
+ISS Software Solutions
+Backend Developer Intern (Laravel)
+Aleppo, Syria | 2026
+Developed, tested, and documented robust RESTful APIs for production client web applications using Laravel.
+Designed and optimized database queries using Eloquent ORM and MySQL to improve response latency.
+Implemented secure user authentication, role-based authorization (RBAC), and server-side request validation.
+Collaborated in a Git/GitHub team workflow, participating in PRs, code reviews, and API testing via Postman.g i t h u b
+COURSES & CERTIFICATIONS
+W a r k a  W a  K a l a m  -  H u m a n  R e s o u r c e s  -  2 0 2 5  -  2 1  h o u r s
+W a r k a  W a  K a l a m  -  T r a i n i n g  O f  T r a i n e r s  -  2 0 2 5  -  3 0  h o u r s
+N e w  H o r i z o n  -  M i c r o s o f t  O f f i c e  A d v a n c e d  -  2 0 2 1O u s o s  -  B a c k  E n d  W e b  D e v e l o p m e n t  -  2 0 2 4  -  3 0  h o u r s
+O u s o s  -  F r o n t  E n d  W e b  D e v e l o p m e n t  -  2 0 2 4  -  3 0  h o u r s
+N e w  H o r i z o n  -  P y t h o n  P r o g r a m m i n g  -  2 0 2 3
+N e w  H o r i z o n  -  C + +  P r o g r a m m i n g  -  2 0 2 3M i d a d  -  R e a c t  J S  &  L a r a v e l  -  I n  P r o g r e s s
++963 968 788 269 | souhaaltahhan@gmail.com | Aleppo, Syria
+=== PAGE 2 ===
+LANGUAGES
+Arabic: Native
+English: Intermediate (B1)TECHNICAL SKILLS
+Backend : Laravel , PHP, Modular Architecture, Multi-Tenancy Architecture,
+RESTful APIs, Eloquent ORM, Fortify (2FA), Spatie RBAC, Sanctum, Service Layer
+Pattern, Event-Driven & Observers, Audit Logging, Multi-Language Localization,
+Swagger (OpenAPI Docs).
+Tools & Workflow: Git & GitHub , Postman, Firebase (FCM).PROJECTS
+Multi-Tenant School SaaS Platform
+• Cloud-based management system for multiple schools featuring isolated tenant scopes and central
+administration.
+• Tech Stack: Laravel 12 (Modular Monolith), Next.js 14, React 18, TypeScript, Spatie RBAC, Swagger,
+MySQL.
+CareerX – Recruitment & Job Board Platform
+• Full-stack recruitment portal featuring real-time SPA navigation, two-factor authentication (2FA), and
+localized UI.
+• Tech Stack: Laravel 12, Inertia.js, React 19, Fortify (2FA), Tailwind CSS, MySQL.
+Task Management System
+• Enterprise task tracking API featuring event-driven architecture and real-time push notifications.
+• Tech Stack: Laravel 12, Service Layer Pattern, Firebase (FCM v1), Spatie RBAC, Sanctum, MySQL.
+LittleHand Bot – Graduation Project
+• Accurate RAG-based AI assistant for corporate knowledge retrieval with semantic vector search and
+zero hallucinations.
+• Tech Stack: Python, RAG Architecture, NLP, Vector Embeddings, Cosine Similarity.
+Multi-Vendor E-Commerce Platform
+• Scalable multi-vendor marketplace handling product catalogues, orders, and payment lifecycles via
+secure APIs.
+• Tech Stack: Laravel, PHP, RESTful APIs, Eloquent ORM, MySQL.

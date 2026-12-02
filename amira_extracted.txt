@@ -1,0 +1,50 @@
+=== PAGE 1 ===
+AMIRAT ALQAMAR HEMAMI
+SUMMARY
+I possess strong problem-solving skills and a positive mindset. I am passionate about providing effective and
+reliable solutions to every project. I am a dedicated and hardworking professional, constantly striving for
+improvement and growth.
+EDUCATION
+PROJECTS
+Syria_ Aleppo • +963 956158867 • hmamyamiratalqamar@gmail.comgithub   Software Engineer
+Codeforces  substack 
+B a c h e l o r  o f  I n f o r m a t i o n  E n g i n e e r i n g  a n d  D i s t r i b u t e d  S y s t e m s
+Al-Shahba Private University  Syria - Aleppo
+GPA: 3.62/4.00 N o v  2 0 2 1  -  j u n e  2 0 2 5
+EXPERIENCE
+G e r m a n y  A s s i s t  &  O p e n  s o u r c e  C o n t r i b u t o r  
+Migration, Employment & Study Support
+Assist immigrants with job search and study placement in Germany, Act as a liaison between applicants and German
+employers/educational institutions and Supported preparation of required documents and application submissions.
+ M y  r e s p o n s i b i l i t i e s
+Worked as part of a technical team of 4 members to design and develop the front-end of internal
+platforms using React.
+Implemented accessibility best practices (a11y) to ensure inclusive and user-friendly interfaces.
+Integrated front-end components with backend services built in Node.js, including connecting to
+and handling data from databases.
+Technologies used: Html , tailwind css,React
+E-commerce  Pentella  
+Pentella is a modern e-commerce platform offering a seamless and stylish online shopping experience.
+Technologies used: Html , tailwind css , Typescript, next js                                                               github
+Job Recruitment Website
+Technologies used:  Html, Css, Javascript, Bootstrap,PHP, Mysql                                                     githubLANGUAGES
+Arabic : Native
+English : level A2
+Brain tumor prediction system (based on magnetic resonance imaging) and detection of heart
+diseases (based on electrocardiogram images)
+Technologies and languages   used: Python, TensorFlow/Keras, and Convolutional Neural Networks (CNNs)
+for automated medical image classification, Html , CSS, Javascript, Bootstrap,Flex,SQLite       github                          
+Heart Disease Prediction System (Data-Based)
+Build a heart disease prediction system using Python, Tkinter, Pandas, and NumPy for data analysis and
+preprocessing.                                                                                                                                    github
+COURSES & SKILLS
+Namaa Project, Athar Project - FrontEnd             link
+Problem solving competition - ICPC                     link
+WARKAH&KALAM- Training of Trainers (TOT)    link
+New Horizon- Master Generative AI                    link
+Namaa Project, Athar Project - Python                link
+Frontend Development: HTML, CSS, JavaScript, Bootstrap, Tailwind CSS , React.js , Next js
+Backend Development: Laravel – MVC, Routing, and Blade Templates
+Prompt Engineering: Skilled in designing and optimizing AI prompts for effective communication and task
+executionSoftware engineerLinkedInPortfolio
+Training certificate
