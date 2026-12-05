@@ -79,7 +79,7 @@ export default function Experience() {
               </div>
 
               <div className="pt-4 border-t border-gray-100 dark:border-gray-800/80 flex flex-wrap gap-2">
-                {["Laravel", "PHP", "RESTful APIs", "MySQL", "Postman", "Git / GitHub"].map((tech) => (
+                {["Laravel", "PHP", "RESTful APIs", "MySQL", "Postman", "Swagger", "Git / GitHub"].map((tech) => (
                   <span
                     key={tech}
                     className="px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 dark:bg-brand-950/60 text-brand-800 dark:text-brand-300"
