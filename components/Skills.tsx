@@ -13,7 +13,7 @@ export default function Skills() {
     {
       title: "Backend & Web Frameworks",
       icon: Server,
-      skills: ["Laravel", "Next.js", "React", "Inertia.js", "Tailwind CSS"],
+      skills: ["Laravel", "Next.js", "React", "Tailwind CSS"],
       description: "Primary focus on Laravel backend development with full-stack integration capabilities."
     },
     {
