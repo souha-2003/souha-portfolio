@@ -37,7 +37,7 @@ export default function Skills() {
     {
       title: "Tools & Workflow",
       icon: Wrench,
-      skills: ["Git & GitHub", "Postman", "Swagger / OpenAPI", "Composer", "Vite & npm", "Agile / Scrum"],
+      skills: ["Git & GitHub", "Postman", "Swagger / OpenAPI", "Composer", "Vite & npm"],
       description: "Version control, API documentation, and collaborative development workflows."
     }
   ];
